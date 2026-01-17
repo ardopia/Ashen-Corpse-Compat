@@ -11,7 +11,7 @@ This addon modifies the GUI to better fit the Ashen resource pack style while en
 </p>
 
 <p align="center">
-If you encounter any issues, please contact me (Ardopia) on the <strong><a href="https://discord.gg/nQAdxtXtae">Ashen Discord server</a></strong>. Do not report these issues to Ashen Owner, as this is just a fan-made addon and is not officially affiliated with the main Ashen resourcepack.
+If you encounter any issues, please contact me (Ardopia) Do not report these issues to Ashen Owner, as this is just a fan-made addon and is not officially affiliated with the main Ashen resourcepack.
 </p>
 
 
