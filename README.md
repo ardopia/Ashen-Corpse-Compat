@@ -7,7 +7,7 @@
 
 
 <p align="center" style="margin-top: 4px;">
-This addon modifies the GUI to better fit the Ashen resource pack style while ensuring compatibility with the <b><a href="https://modrinth.com/mod/corpse">Corpse</a></b> mod.
+This addon modifies the GUI to better fit the Ashen resource pack style while ensuring compatibility with the <b><a href="https://modrinth.com/mod/curios">Curios</a></b> mod.
 </p>
 
 <p align="center">
@@ -24,5 +24,5 @@ Aim_Boot – <a href="https://modrinth.com/resourcepack/ashen" target="_blank"><
 </p>
 
 <p align="center">
-<a href="https://modrinth.com/mod/corpse" target="_blank"><b>Corpse</b></a> mod by <b>henkelmax</b>
+<a href="https://modrinth.com/mod/curios" target="_blank"><b>Curios/b></a> mod by <b>TheIllusiveC4</b>
 </p>
